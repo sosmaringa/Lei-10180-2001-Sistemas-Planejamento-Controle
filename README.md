@@ -1,5 +1,7 @@
 # Lei nº 10.180, de 2001 — Áudio completo
 
+Áudio produzido em 12 de dezembro de 2026.
+
 Lei nº 10.180, de 6 de fevereiro de 2001 (organiza e disciplina os Sistemas de Planejamento e de Orçamento Federal, de Administração Financeira Federal, de Contabilidade Federal e de Controle Interno do Poder Executivo Federal, e dá outras providências) — texto compilado, em áudio, em português, lida do início ao fim.
 
 **Ouça online:** https://sosmaringa.github.io/Lei-10180-2001-Sistemas-Planejamento-Controle/
